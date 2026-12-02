@@ -96,9 +96,6 @@ I've successfully delivered **40+ projects**, scraped **millions of records**, h
 
 *I enjoy solving hard problems, optimizing systems, and building tools that actually get used.*
 </br>
-<p aligh="left">
-  <img height="175px" src="https://github-readme-stats-coral-phi-94.vercel.app/api/top-langs/?username=pipinstallshan&layout=compact&theme=midnight-purple" />
-</p>
 
 ---
 
@@ -112,9 +109,6 @@ I've successfully delivered **40+ projects**, scraped **millions of records**, h
 
 ---
 
-<p aligh="left">
-  <img height="175px" src="https://github-readme-stats-coral-phi-94.vercel.app/api?username=pipinstallshan&custom_title=Github%20Stats&show_icons=true&rank_icon=github&theme=midnight-purple" />
-</p>
 <h3 align="left">Support:</h3>
 <p><a href="https://www.buymeacoffee.com/pipinstallshan"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://www.buymeacoffee.com/pipinstallshan" /></a></p><br></br>
 
